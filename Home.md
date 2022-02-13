@@ -1,4 +1,4 @@
-```
+```xml
 	        <plugin>
 	            <groupId>org.basepom.maven</groupId>
 	            <artifactId>duplicate-finder-maven-plugin</artifactId>
